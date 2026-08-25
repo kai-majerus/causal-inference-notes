@@ -2,7 +2,7 @@
 A repository to store notes and projects on causal inference topics.
 
 ## Start here
-- Causal Mixtape notes folder: [`notes/causal-mixtape`](./notes/causal-mixtape/)
+- Causal Inference: The Remix notes folder: [`notes/causal-remix`](./notes/causal-remix/)
 - Copy-ready notation and DAG syntax: [`reference/causal-inference-syntax.ipynb`](./reference/causal-inference-syntax.ipynb)
 
 ## Setup
